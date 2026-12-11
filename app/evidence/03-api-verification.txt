@@ -1,0 +1,5 @@
+Created booking id: 4
+GET /api/bookings (active count=3): [{"id":1,"roomId":1,"roomName":"Phòng Sen","owner":"Nam","title":"Họp nhóm tuần","date":"2026-12-14","startTime":"09:00","endTime":"10:00"},{"id":3,"roomId":2,"roomName":"Phòng Trúc","owner":"Hà","title":"Phỏng vấn","date":"2026-12-14","startTime":"13:30","endTime":"14:30"},{"id":2,"roomId":3,"roomName":"Phòng Mai","owner":"Nam","title":"Demo cho khách","date":"2026-12-15","startTime":"14:00","endTime":"15:30"}]
+GET /api/bookings?owner=Nam (active count=2): [{"id":1,"roomId":1,"roomName":"Phòng Sen","owner":"Nam","title":"Họp nhóm tuần","date":"2026-12-14","startTime":"09:00","endTime":"10:00"},{"id":2,"roomId":3,"roomName":"Phòng Mai","owner":"Nam","title":"Demo cho khách","date":"2026-12-15","startTime":"14:00","endTime":"15:30"}]
+PATCH /api/bookings/4/cancel (2nd time): HTTP 409 {"error":"Lịch đặt phòng đã bị hủy trước đó"}
+PATCH /api/bookings/999999/cancel: HTTP 404 {"error":"Không tìm thấy lịch đặt phòng"}
